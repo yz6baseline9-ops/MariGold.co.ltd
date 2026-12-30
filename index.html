@@ -80,4 +80,372 @@ section{padding:84px 0}
 .check input{margin-top:7px;width:18px;height:18px;accent-color:var(--green)}
 .result{margin-top:14px;padding:14px 16px;background:var(--mint);border-radius:14px;font-size:14px}
 .mint{background:var(--mint)}
-.split{display:grid;grid-template-columns:1fr 1fr
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split .ph{aspect-ratio:4/3}
+.steps{margin-top:28px;display:grid;gap:0}
+.step{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:18px 0;border-bottom:1px dashed #cdbd95}
+.step b{font-family:"Zen Maru Gothic";color:var(--sun-d);font-size:14px;letter-spacing:.1em;padding-top:2px}
+.step h3{font-size:19px;margin-bottom:2px}.step p{font-size:15px;color:var(--mute)}
+.callout{margin-top:22px;background:#fff3cf;border-radius:16px;padding:16px 20px;font-size:14px}
+.dark{background:var(--green);color:#e6efe9}
+.dark h2{color:#fff}.dark .kick{color:#fbd467}
+.co{display:grid;grid-template-columns:150px 1fr;margin-top:22px;max-width:760px;border-top:1px solid var(--line)}
+.co dt,.co dd{padding:14px 0;border-bottom:1px solid var(--line)}.co dt{font:700 14px "Zen Maru Gothic";color:var(--green)}
+footer{background:#163529;color:#b9cdc2;padding:36px 0;font-size:13px}
+@media(max-width:860px){
+ nav{display:none}.hgrid,.split,.panel{grid-template-columns:1fr}.hero .ph{aspect-ratio:4/3;transform:none}
+ .c3,.doors{grid-template-columns:1fr}section{padding:56px 0}.panel{padding:24px}.co{grid-template-columns:1fr}.co dt{border:0;padding-bottom:0}
+ .step{grid-template-columns:1fr;gap:2px}
+}
+  </style>
+ </head>
+ <body>
+  <header>
+   <div class="wrap">
+    <a class="logo" href="#top">
+     <svg class="mk" width="40" height="40" viewBox="0 0 200 200" role="img" aria-label="マリーゴールドのロゴマーク">
+      <g fill="#d19a10">
+       <circle cx="100" cy="100" r="30" /><circle cx="100" cy="22" r="10" /><circle cx="100" cy="178" r="10" /><circle cx="22" cy="100" r="10" /><circle cx="178" cy="100" r="10" />
+      </g>
+      <circle cx="100" cy="100" r="68" fill="none" stroke="#d19a10" stroke-width="9" />
+     </svg>
+     <span>マリーゴールド<small>MARIGOLD</small></span>
+    </a>
+    <nav>
+     <a href="#doors">ご相談の入り口</a><a href="#vision">構想と原則</a><a href="#cases">活用場面</a><a href="#trust">信頼と安全</a><a href="#story">人生の栞</a><a href="#about">会社概要</a>
+    </nav>
+    <a class="btn sun" href="#contact" style="padding:10px 22px;font-size:14px">お問い合わせ</a>
+   </div>
+  </header>
+  <main id="top">
+   <div class="hero">
+    <div class="wrap hgrid">
+     <div>
+      <div class="kick">MARIGOLD / OUR VISION</div>
+      <h1>必要な情報を、必要な人へ。
+       <br>
+       医療と介護を、もっと近くに。</h1>
+      <p class="lead">既存の担い手がそれぞれの役割を保ったまま、安全に参加できる。医療・介護の「ネットワークのネットワーク」を、私たちは目指します。</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 18px">
+       <a class="btn" href="#vision">構想を詳しく見る</a><a class="btn ghost" href="#doors">あなたの立場から探す</a>
+      </div>
+      <p class="small">本サイトは構想段階の協議用プロトタイプです。サービス提供や実証参加が確定したことを示すものではありません。</p>
+     </div>
+     <div class="ph">
+      <img src="https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280" alt="医療現場で対話する人々">
+     </div>
+    </div>
+   </div>
+   <section id="doors" style="padding-top:40px">
+    <div class="wrap">
+     <div class="kick">ENTRANCE</div>
+     <h2>あなたの立場から、はじめましょう</h2>
+     <p class="sec-lead">いまの状況に近いものを選ぶと、下に内容が出ます。</p>
+     <div class="doors" role="tablist">
+      <button class="door main" role="tab" aria-selected="true" data-k="hr"><span class="who">法人・人事ご担当の方</span>
+       <h3>介護離職を、
+        <br>
+        防ぎたい</h3>
+       <p>社員が仕事と介護を両立できるよう、情報整理の面から支えます。</p>
+       <span class="go">内容を見る →</span></button> <button class="door" role="tab" aria-selected="false" data-k="family"><span class="who">ご家族の方</span>
+       <h3>親の介護が、
+        <br>
+        始まった</h3>
+       <p>まずは、いまの状況を整理するところから。</p>
+       <span class="go">内容を見る →</span></button> <button class="door" role="tab" aria-selected="false" data-k="shiori"><span class="who">ご自身の備えとして</span>
+       <h3>「人生の栞」を
+        <br>
+        知りたい</h3>
+       <p>自分の言葉で、人生の一片を記録する。</p>
+       <span class="go">内容を見る →</span></button>
+     </div>
+     <div class="panel" id="p-hr" role="tabpanel">
+      <div>
+       <h4>こんなお悩みに</h4>
+       <ul>
+        <li>介護を理由に、経験のある社員が離職してしまうのではと不安</li>
+        <li>誰がいつ介護に直面するのか、把握しづらい</li>
+        <li>制度はあるが、使い方が社員に伝わっていない</li>
+       </ul>
+      </div>
+      <div>
+       <h4>ご相談いただけること</h4>
+       <ul>
+        <li>社員向けの「介護の備え」情報整理の仕組みづくり</li>
+        <li>相談先・制度・家族との情報共有の標準的な流れ</li>
+        <li>範囲を小さく決めた、試行からのスタート</li>
+       </ul>
+      </div>
+      <div class="act">
+       <a class="btn sun" href="#contact">導入について相談する</a><span class="small">まずは状況をうかがい、必要な範囲をご一緒に決めます。</span>
+      </div>
+     </div>
+     <div class="panel" id="p-family" role="tabpanel" hidden>
+      <div>
+       <h4>いまの状況を、5つの視点で整理</h4>
+       <div class="check" id="chk">
+        <label><input type="checkbox"> 本人の飲んでいる薬を、一覧にできている</label> <label><input type="checkbox"> かかりつけ医・通院先の連絡先が分かる</label> <label><input type="checkbox"> 本人の希望（延命・施設・在宅）を話し合った</label> <label><input type="checkbox"> 介護保険の担当者（ケアマネジャー等）を把握している</label> <label><input type="checkbox"> 緊急時に、誰が何をするか家族で決めてある</label>
+       </div>
+       <div class="result" id="res" aria-live="polite">チェックすると、次にやることが表示されます。</div>
+      </div>
+      <div>
+       <h4>ご安心ください</h4>
+       <ul>
+        <li>この画面の入力内容は、保存も送信もされません。</li>
+        <li>個別の介護相談は、現在お受けしていません。お近くの地域包括支援センターが、無料で相談に乗ってくれます。</li>
+       </ul>
+      </div>
+     </div>
+     <div class="panel" id="p-shiori" role="tabpanel" hidden>
+      <div>
+       <h4>「人生の栞」とは</h4>
+       <p>毎月ひとつのお題に向き合い、自分の言葉で人生の一片を記録していく、スモール＆スローな通信型サービスです。</p>
+      </div>
+      <div>
+       <h4>大切にしていること</h4>
+       <ul>
+        <li>本人の意思が、すべての出発点</li>
+        <li>決められない日があっても自分を責めない</li>
+       </ul>
+       <p class="small" style="margin-top:8px">先行モニターを募集する構想です。現在、準備中です。</p>
+      </div>
+      <div class="act">
+       <a class="btn ghost" href="#story">詳しく見る</a>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="vision" class="mint">
+    <div class="wrap">
+     <div class="kick">01 / THE CHALLENGE</div>
+     <h2>支える人が変わっても、
+      <br>
+      情報は途切れないように。</h2>
+     <p class="sec-lead">病院から在宅への移行、救急搬送、日々の見守り。関係者が変わる場面で、必要な情報が異なるシステムや組織の間に分かれています。共有が遅れたり、確認の負担が集中したりしないよう、現場の業務に沿った安全な情報循環が必要です。</p>
+     <div class="kick" style="margin-top:56px">02 / OUR APPROACH</div>
+     <h2>置き換えるのではなく、
+      <br>
+      公正につなぐ。</h2>
+     <p class="sec-lead">電子カルテ、介護ソフト、医療機関、介護事業者、薬局、訪問看護、自治体、保険者、地域連携ネットワーク、患者・利用者。それぞれが参加・接続し、適切な役割と権限のもとで参加できる「中立的な接続・情報循環基盤」を構想しています。国の全国医療情報プラットフォーム等を代替するものではありません。既存の制度・サービス・ネットワークを、現場の業務として使える状態にするための実装・運用・信頼のレイヤーを担うと考えています。</p>
+     <div class="cards c3">
+      <div class="card">
+       <span class="n">01</span>
+       <h3>既存の仕組みを尊重</h3>
+       <p>導入済みの製品、地域の連携、専門職の業務を前提に接続方法を検討します。</p>
+      </div>
+      <div class="card">
+       <span class="n">02</span>
+       <h3>必要な情報を、適切に</h3>
+       <p>目的、同意、権限、共有範囲を整理し、必要な場面での安全な情報循環を目指します。</p>
+      </div>
+      <div class="card">
+       <span class="n">03</span>
+       <h3>中立で公正な参加</h3>
+       <p>特定の製品や組織への置き換えを前提とせず、参加条件と責任を明確にします。</p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="cases">
+    <div class="wrap split">
+     <div>
+      <div class="kick">03 / INITIAL USE CASES</div>
+      <h2>現場の接点から、
+       <br>
+       確かめる。</h2>
+      <p class="sec-lead">最初から広域・全領域をつなぐのではなく、情報共有の必要性が高い場面を選び、関係者とともに業務と安全性を検証します。</p>
+      <div class="steps">
+       <div class="step">
+        <b>SCENE 01</b>
+        <div>
+         <h3>病院から在宅・介護へ</h3>
+         <p>急性期・病院から生活の場への移行時に、引き継ぎに必要な情報を関係する専門職が確認できる連携を検討します。</p>
+        </div>
+       </div>
+       <div class="step">
+        <b>SCENE 02</b>
+        <div>
+         <h3>救急搬送時の情報共有</h3>
+         <p>緊急時に必要な情報について、共有条件や確認手順を整理し、搬送に関わる人の判断を支える方法を検討します。</p>
+        </div>
+       </div>
+       <div class="step" style="border:0">
+        <b>SCENE 03</b>
+        <div>
+         <h3>見守りと異常兆候の確認</h3>
+         <p>日常の変化を見逃さないため、兆候の整理から専門職による確認・エスカレーションまでを支援する方法を検討します。</p>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="ph" style="aspect-ratio:4/5">
+      <img src="https://images.pexels.com/photos/18429308/pexels-photo-18429308.jpeg" alt="介護施設で、職員と高齢の方が笑顔で話している様子">
+     </div>
+    </div>
+   </section>
+   <section id="trust" class="dark">
+    <div class="wrap">
+     <div class="kick">04 / TRUST &amp; SAFETY</div>
+     <h2>つながる前に、
+      <br>
+      守るべきことを。</h2>
+     <p style="max-width:660px;color:#cfe0d6">便利さを先行させず、本人と現場の信頼を設計の出発点に置きます。</p>
+     <div class="cards c3">
+      <div class="card">
+       <h3>本人同意と要配慮個人情報</h3>
+       <p>利用目的、同意の取り扱い、アクセス権限、記録、情報の最小化について、関係者と制度上・実務上の整理を行います。</p>
+      </div>
+      <div class="card">
+       <h3>医療安全・倫理・資格と責任分界</h3>
+       <p>誰が確認し、判断し、対応するのか。専門職の資格や業務範囲、誤情報や遅延時の扱いを含め、運用上の責任を明確にしていきます。</p>
+      </div>
+      <div class="card" style="background:#fff3cf">
+       <h3>AIは専門職の確認を支援</h3>
+       <p>AIが診断や治療の最終判断を行うことは想定していません。情報の整理や異常兆候への気づきを補助し、専門職による確認と適切なエスカレーションを支えます。</p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section>
+    <div class="wrap">
+     <div class="kick">05 / SHARED VALUE</div>
+     <h2>それぞれの立場に、
+      <br>
+      参加する意味を。</h2>
+     <div class="cards c3">
+      <div class="card">
+       <h3>医療・介護の現場へ</h3>
+       <p>医療機関、介護事業者、薬局、訪問看護が、既存の業務を尊重しながら必要な情報を確認できる接点を目指します。</p>
+      </div>
+      <div class="card">
+       <h3>地域の担い手へ</h3>
+       <p>自治体、保険者、地域連携ネットワークが、既存の取り組みを生かしながら協議・運用できる基盤を目指します。</p>
+      </div>
+      <div class="card">
+       <h3>患者・利用者へ</h3>
+       <p>支える人や場所が変わっても、本人の意思と情報の保護を大切にしながら、切れ目の少ない支援につなげます。</p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="mint">
+    <div class="wrap">
+     <div class="kick">06 / COLLABORATIVE VALIDATION</div>
+     <h2>共同で確かめる。</h2>
+     <p class="sec-lead">共同実証を構想しています。自治体、医療機関、介護事業者、地域の関係者との協議を経て、対象、参加方法、評価項目を具体化します。現時点で参加主体や実施時期が確定したことを示すものではありません。</p>
+     <div class="steps" style="max-width:720px">
+      <div class="step">
+       <b>STEP 01</b>
+       <div>
+        <h3>対話と要件整理</h3>
+        <p>現場の課題、制度上の条件、同意・安全・責任分界を関係者と確認します。</p>
+       </div>
+      </div>
+      <div class="step">
+       <b>STEP 02</b>
+       <div>
+        <h3>小さく共同実証</h3>
+        <p>合意したユースケースと範囲で、業務への適合性と安全な運用を検証します。</p>
+       </div>
+      </div>
+      <div class="step" style="border:0">
+       <b>STEP 03</b>
+       <div>
+        <h3>評価し、段階的に拡大</h3>
+        <p>得られた知見を検証し、参加者と協議しながら対象や接続を広げるか判断します。</p>
+       </div>
+      </div>
+     </div>
+     <div class="callout">制度上・法的な整理や実施条件は、今後の協議を踏まえて検討します。未確認の制度日程や法的結論を前提とするものではありません。</div>
+    </div>
+   </section>
+   <section id="story">
+    <div class="wrap split">
+     <div class="ph" style="aspect-ratio:4/3">
+      <img src="https://images.pexels.com/photos/6653919/pexels-photo-6653919.jpeg" alt="金色の表紙のノートに、ペンで書き込む手元">
+     </div>
+     <div>
+      <div class="kick">PERSONAL STORY PROJECT</div>
+      <h2>人生の栞</h2>
+      <p>毎月ひとつのお題に向き合い、自分の言葉で人生の一片を記録していく、スモール＆スローな通信型サービスです。</p>
+      <div class="callout">先行モニターを先着順・人数限定で募集する構想です。現在、先行モニター準備中です。</div>
+     </div>
+    </div>
+   </section>
+   <section id="about" class="mint" style="padding:64px 0">
+    <div class="wrap">
+     <div class="kick">COMPANY</div>
+     <h2>会社概要</h2>
+     <dl class="co">
+      <dt>屋号</dt>
+      <dd>
+       マリーゴールド（Marigold）
+       <br>
+       <span class="small">個人事業として運営しています。株式会社設立準備中です。</span>
+      </dd>
+      <dt>代表</dt>
+      <dd>三宅 由三</dd>
+      <dt>所在地</dt>
+      <dd>
+       東京都千代田区内を予定しています。
+       <br>
+       <span class="small">番地・ビル名は、確定後に掲載します。</span>
+      </dd>
+      <dt>事業内容</dt>
+      <dd>本人中心の医療・介護情報の連携に関する、仕組みの企画・設計・運用支援</dd>
+      <dt>稼働日・受付</dt>
+      <dd>
+       稼働日：月・火・木・金（週4日。祝日・年末年始・夏季休暇を除く）
+       <br>
+       受付：お問い合わせ窓口の公開後は、メール・フォームを24時間受け付けます。返信は、原則として翌稼働日以降に順次お送りします。
+      </dd>
+     </dl>
+    </div>
+   </section>
+   <section id="contact" class="dark">
+    <div class="wrap">
+     <div class="kick">CONTACT</div>
+     <h2>対話から、
+      <br>
+      次のつながりへ。</h2>
+     <p style="max-width:640px;color:#cfe0d6">医療・介護の情報連携や共同実証について、さまざまな立場の方々との対話を大切にします。</p>
+     <div class="callout" style="color:#33403b;max-width:640px">
+      <b>お問い合わせ窓口について</b>
+      <br>
+      現在、正式なお問い合わせ窓口を準備しています。公開後、このページでご案内します。未公開の連絡先への送信や受付はできません。
+     </div>
+     <div class="callout" style="color:#33403b;max-width:640px">
+      <b>対応時間のご案内</b>
+      <br>
+      ご連絡は24時間お送りいただけますが、返信は稼働日に順次行います。休業日や夜間の緊急対応は行っていません。
+      <br>
+      現在は準備中のため、サービスの提供・サポートは、稼働日の範囲での対応（ベストエフォート）となります。
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="wrap">
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px">
+     <svg class="mk" width="44" height="44" viewBox="0 0 200 200" role="img" aria-label="マリーゴールドのロゴマーク">
+      <g fill="#d19a10">
+       <circle cx="100" cy="100" r="30" /><circle cx="100" cy="22" r="10" /><circle cx="100" cy="178" r="10" /><circle cx="22" cy="100" r="10" /><circle cx="178" cy="100" r="10" />
+      </g>
+      <circle cx="100" cy="100" r="68" fill="none" stroke="#d19a10" stroke-width="9" />
+     </svg>
+     <b style="color:#fff;font-size:16px">マリーゴールド</b>
+    </div>
+    <p>医療と介護のあいだに、よりよい接点を。</p>
+    <p>個人事業として運営しています（株式会社設立準備中）。</p>
+    <p style="margin-top:8px">本サイトの内容は構想段階のものを含み、特定の機関の承認・参画を示すものではありません。医療上の助言を行うものではありません。</p>
+   </div>
+  </footer>
+  <script>
+const tabs=[...document.querySelectorAll('.door')];
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-selected',x===t));['hr','family','shiori'].forEach(k=>document.getElementById('p-'+k).hidden=k!==t.dataset.k)}));
+const tips=["薬の名前・量・飲む時間を一枚にまとめましょう（お薬手帳の写しで十分です）。","かかりつけ医・通院先・薬局の連絡先を、家族みんなが見られる形にしましょう。","元気なうちに、望む暮らしと医療の希望を一度話してみましょう。","地域包括支援センターに相談すると、担当者を紹介してもらえます。","救急のとき誰が連絡し、誰が付き添うかを決めておきましょう。"];
+const chk=[...document.querySelectorAll('#chk input')],res=document.getElementById('res');
+chk.forEach(c=>c.addEventListener('change',()=>{const n=chk.filter(x=>x.checked).length,i=chk.findIndex(x=>!x.checked);res.textContent=n===5?"5つすべて整理できています。変化があったときに見直しましょう。":`${n}/5 整理済み。次の一歩：${tips[i]}`}));
+  </script>
+ </body>
+</html>
